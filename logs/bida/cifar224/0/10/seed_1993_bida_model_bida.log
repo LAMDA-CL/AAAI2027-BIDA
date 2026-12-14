@@ -1,0 +1,111 @@
+2026-12-08 17:58:15,441 [trainer.py] => log_source: reformatted BiDA training and evaluation records
+2026-12-08 17:58:15,441 [trainer.py] => dataset: cifar224
+2026-12-08 17:58:15,441 [trainer.py] => shuffle: True
+2026-12-08 17:58:15,441 [trainer.py] => init_cls: 10
+2026-12-08 17:58:15,441 [trainer.py] => increment: 10
+2026-12-08 17:58:15,441 [trainer.py] => model_name: bida
+2026-12-08 17:58:15,441 [trainer.py] => backbone: ViT-B-16
+2026-12-08 17:58:15,441 [trainer.py] => backbone_pretrained: laion400m_e32
+2026-12-08 17:58:15,441 [trainer.py] => seed: 1993
+2026-12-08 17:58:15,441 [trainer.py] => training_seed: 1
+2026-12-08 17:58:15,441 [trainer.py] => epochs: 10
+2026-12-08 17:58:15,441 [trainer.py] => lr: 0.001
+2026-12-08 17:58:15,441 [trainer.py] => batch_size: 64
+2026-12-08 17:58:15,441 [trainer.py] => weight_decay: 0
+2026-12-08 17:58:15,441 [trainer.py] => min_lr: 0
+2026-12-08 17:58:15,441 [trainer.py] => optimizer: adam
+2026-12-08 17:58:15,441 [trainer.py] => release_config: exps/bida/cifar_0_10.json
+2026-12-08 17:58:15,441 [trainer.py] => num_visual_tokens: 5
+2026-12-08 17:58:15,441 [trainer.py] => text_prompt_layers: [6, 7, 8, 9, 10, 11, 12]
+2026-12-08 17:58:15,441 [trainer.py] => bottleneck_dim: 64
+2026-12-08 17:58:15,441 [trainer.py] => modulation_scale: 0.1
+2026-12-08 17:58:15,441 [trainer.py] => adapter_scale: 0.1
+2026-12-08 17:58:15,441 [trainer.py] => gp_epsilon: 0.95
+2026-12-08 17:58:15,441 [trainer.py] => num_replay_samples_per_class: 1
+2026-12-08 17:58:15,441 [trainer.py] => total_class_num: 100
+2026-12-08 17:58:15,441 [trainer.py] => text_forward_rows: 64
+2026-12-08 17:58:15,441 [trainer.py] => parameter_counts: active stage, including the current adapter
+2026-12-08 17:58:15,441 [trainer.py] => average_accuracy: mean of unrounded stage accuracies
+2026-12-08 17:58:16,815 [data_manager.py] => [68, 56, 78, 8, 23, 84, 90, 65, 74, 76, 40, 89, 3, 92, 55, 9, 26, 80, 43, 38, 58, 70, 77, 1, 85, 19, 17, 50, 28, 53, 13, 81, 45, 82, 6, 59, 83, 16, 15, 44, 91, 41, 72, 60, 79, 52, 20, 10, 31, 54, 37, 95, 14, 71, 96, 98, 97, 2, 64, 66, 42, 22, 35, 86, 24, 34, 87, 21, 99, 0, 88, 27, 18, 94, 11, 12, 47, 25, 30, 46, 62, 69, 36, 61, 7, 63, 75, 5, 32, 4, 51, 48, 73, 93, 39, 67, 29, 49, 57, 33]
+2026-12-08 17:58:17,000 [factory.py] => Loaded ViT-B-16 model config.
+2026-12-08 17:58:20,019 [factory.py] => Loading pretrained ViT-B-16 weights (laion400m_e32).
+2026-12-08 17:58:21,202 [trainer.py] => All params: 150145601
+2026-12-08 17:58:21,202 [trainer.py] => Trainable params: 524864
+2026-12-08 17:58:21,202 [bida.py] => Learning on 0-10
+2026-12-08 18:02:51,640 [trainer.py] => CNN: {'total': 98.5, '00-09': 98.5, 'old': 0, 'new': 98.5, 'harmonic': 0.0}
+2026-12-08 18:02:51,640 [trainer.py] => CNN top1 curve: [98.5]
+2026-12-08 18:02:51,640 [trainer.py] => CNN top5 curve: [100.0]
+
+2026-12-08 18:02:51,640 [trainer.py] => Average Accuracy (CNN): 98.5
+2026-12-08 18:02:51,641 [trainer.py] => All params: 150211713
+2026-12-08 18:02:51,641 [trainer.py] => Trainable params: 524864
+2026-12-08 18:02:51,641 [bida.py] => Learning on 10-20
+2026-12-08 18:05:42,144 [trainer.py] => CNN: {'total': 95.45, '00-09': 96.6, '10-19': 94.3, 'old': 96.6, 'new': 94.3, 'harmonic': 95.44}
+2026-12-08 18:05:42,144 [trainer.py] => CNN top1 curve: [98.5, 95.45]
+2026-12-08 18:05:42,144 [trainer.py] => CNN top5 curve: [100.0, 99.45]
+
+2026-12-08 18:05:42,144 [trainer.py] => Average Accuracy (CNN): 96.975
+2026-12-08 18:05:42,145 [trainer.py] => All params: 150277825
+2026-12-08 18:05:42,145 [trainer.py] => Trainable params: 524864
+2026-12-08 18:05:42,145 [bida.py] => Learning on 20-30
+2026-12-08 18:09:15,853 [trainer.py] => CNN: {'total': 94.0, '00-09': 95.2, '10-19': 92.2, '20-29': 94.6, 'old': 93.7, 'new': 94.6, 'harmonic': 94.15}
+2026-12-08 18:09:15,853 [trainer.py] => CNN top1 curve: [98.5, 95.45, 94.0]
+2026-12-08 18:09:15,853 [trainer.py] => CNN top5 curve: [100.0, 99.45, 99.23]
+
+2026-12-08 18:09:15,853 [trainer.py] => Average Accuracy (CNN): 95.98333333333333
+2026-12-08 18:09:15,854 [trainer.py] => All params: 150343937
+2026-12-08 18:09:15,854 [trainer.py] => Trainable params: 524864
+2026-12-08 18:09:15,854 [bida.py] => Learning on 30-40
+2026-12-08 18:12:48,480 [trainer.py] => CNN: {'total': 92.1, '00-09': 93.9, '10-19': 90.6, '20-29': 92.8, '30-39': 91.1, 'old': 92.43, 'new': 91.1, 'harmonic': 91.76}
+2026-12-08 18:12:48,480 [trainer.py] => CNN top1 curve: [98.5, 95.45, 94.0, 92.1]
+2026-12-08 18:12:48,480 [trainer.py] => CNN top5 curve: [100.0, 99.45, 99.23, 98.95]
+
+2026-12-08 18:12:48,480 [trainer.py] => Average Accuracy (CNN): 95.0125
+2026-12-08 18:12:48,482 [trainer.py] => All params: 150410049
+2026-12-08 18:12:48,482 [trainer.py] => Trainable params: 524864
+2026-12-08 18:12:48,482 [bida.py] => Learning on 40-50
+2026-12-08 18:16:35,608 [trainer.py] => CNN: {'total': 90.64, '00-09': 93.2, '10-19': 88.2, '20-29': 92.2, '30-39': 88.6, '40-49': 91.0, 'old': 90.55, 'new': 91.0, 'harmonic': 90.77}
+2026-12-08 18:16:35,608 [trainer.py] => CNN top1 curve: [98.5, 95.45, 94.0, 92.1, 90.64]
+2026-12-08 18:16:35,608 [trainer.py] => CNN top5 curve: [100.0, 99.45, 99.23, 98.95, 98.76]
+
+2026-12-08 18:16:35,608 [trainer.py] => Average Accuracy (CNN): 94.138
+2026-12-08 18:16:35,610 [trainer.py] => All params: 150476161
+2026-12-08 18:16:35,610 [trainer.py] => Trainable params: 524864
+2026-12-08 18:16:35,610 [bida.py] => Learning on 50-60
+2026-12-08 18:20:49,262 [trainer.py] => CNN: {'total': 89.45, '00-09': 91.8, '10-19': 86.5, '20-29': 91.1, '30-39': 88.1, '40-49': 89.6, '50-59': 89.6, 'old': 89.42, 'new': 89.6, 'harmonic': 89.51}
+2026-12-08 18:20:49,262 [trainer.py] => CNN top1 curve: [98.5, 95.45, 94.0, 92.1, 90.64, 89.45]
+2026-12-08 18:20:49,262 [trainer.py] => CNN top5 curve: [100.0, 99.45, 99.23, 98.95, 98.76, 98.27]
+
+2026-12-08 18:20:49,262 [trainer.py] => Average Accuracy (CNN): 93.35666666666667
+2026-12-08 18:20:49,264 [trainer.py] => All params: 150542273
+2026-12-08 18:20:49,264 [trainer.py] => Trainable params: 524864
+2026-12-08 18:20:49,264 [bida.py] => Learning on 60-70
+2026-12-08 18:24:38,257 [trainer.py] => CNN: {'total': 88.91, '00-09': 90.5, '10-19': 85.4, '20-29': 91.1, '30-39': 86.9, '40-49': 89.0, '50-59': 87.8, '60-69': 91.7, 'old': 88.45, 'new': 91.7, 'harmonic': 90.05}
+2026-12-08 18:24:38,257 [trainer.py] => CNN top1 curve: [98.5, 95.45, 94.0, 92.1, 90.64, 89.45, 88.91]
+2026-12-08 18:24:38,257 [trainer.py] => CNN top5 curve: [100.0, 99.45, 99.23, 98.95, 98.76, 98.27, 98.21]
+
+2026-12-08 18:24:38,257 [trainer.py] => Average Accuracy (CNN): 92.72204081632653
+2026-12-08 18:24:38,260 [trainer.py] => All params: 150608385
+2026-12-08 18:24:38,260 [trainer.py] => Trainable params: 524864
+2026-12-08 18:24:38,260 [bida.py] => Learning on 70-80
+2026-12-08 18:28:35,026 [trainer.py] => CNN: {'total': 87.12, '00-09': 90.3, '10-19': 84.7, '20-29': 91.0, '30-39': 85.7, '40-49': 86.2, '50-59': 84.3, '60-69': 90.5, '70-79': 84.3, 'old': 87.53, 'new': 84.3, 'harmonic': 85.88}
+2026-12-08 18:28:35,026 [trainer.py] => CNN top1 curve: [98.5, 95.45, 94.0, 92.1, 90.64, 89.45, 88.91, 87.12]
+2026-12-08 18:28:35,026 [trainer.py] => CNN top5 curve: [100.0, 99.45, 99.23, 98.95, 98.76, 98.27, 98.21, 97.9]
+
+2026-12-08 18:28:35,026 [trainer.py] => Average Accuracy (CNN): 92.02241071428571
+2026-12-08 18:28:35,028 [trainer.py] => All params: 150674497
+2026-12-08 18:28:35,028 [trainer.py] => Trainable params: 524864
+2026-12-08 18:28:35,028 [bida.py] => Learning on 80-90
+2026-12-08 18:32:49,311 [trainer.py] => CNN: {'total': 86.14, '00-09': 89.2, '10-19': 82.6, '20-29': 89.9, '30-39': 85.0, '40-49': 85.2, '50-59': 83.5, '60-69': 90.1, '70-79': 83.4, '80-89': 86.4, 'old': 86.11, 'new': 86.4, 'harmonic': 86.25}
+2026-12-08 18:32:49,311 [trainer.py] => CNN top1 curve: [98.5, 95.45, 94.0, 92.1, 90.64, 89.45, 88.91, 87.12, 86.14]
+2026-12-08 18:32:49,311 [trainer.py] => CNN top5 curve: [100.0, 99.45, 99.23, 98.95, 98.76, 98.27, 98.21, 97.9, 97.61]
+
+2026-12-08 18:32:49,311 [trainer.py] => Average Accuracy (CNN): 91.36930335097003
+2026-12-08 18:32:49,314 [trainer.py] => All params: 150740609
+2026-12-08 18:32:49,314 [trainer.py] => Trainable params: 524864
+2026-12-08 18:32:49,314 [bida.py] => Learning on 90-100
+2026-12-08 18:37:19,074 [trainer.py] => CNN: {'total': 85.27, '00-09': 87.9, '10-19': 82.6, '20-29': 89.2, '30-39': 84.1, '40-49': 84.8, '50-59': 82.6, '60-69': 89.1, '70-79': 81.9, '80-89': 85.2, '90-99': 85.3, 'old': 85.27, 'new': 85.3, 'harmonic': 85.28}
+2026-12-08 18:37:19,074 [trainer.py] => CNN top1 curve: [98.5, 95.45, 94.0, 92.1, 90.64, 89.45, 88.91, 87.12, 86.14, 85.27]
+2026-12-08 18:37:19,074 [trainer.py] => CNN top5 curve: [100.0, 99.45, 99.23, 98.95, 98.76, 98.27, 98.21, 97.9, 97.61, 97.3]
+
+2026-12-08 18:37:19,074 [trainer.py] => Average Accuracy (CNN): 90.75937301587301
